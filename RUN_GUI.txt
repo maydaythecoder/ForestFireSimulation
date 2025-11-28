@@ -1,0 +1,1 @@
+brew install gnuplot && cd t500_L200_FF500_M4 && gnuplot anim-density.gp
